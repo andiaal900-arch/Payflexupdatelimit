@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PayFlex Service</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+  background: linear-gradient(135deg,#eef2f7,#f8fafc);
+  color:#1a1a1a;
+}
+
+/* HEADER */
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 30px;
+}
+
+.logo{
+  font-size:22px;
+  font-weight:bold;
+}
+
+.badge{
+  background:#e6f4ff;
+  color:#0072ff;
+  padding:6px 12px;
+  border-radius:20px;
+  font-size:12px;
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:40px 20px 10px;
+}
+
+.hero h1{
+  font-size:32px;
+  margin-bottom:10px;
+}
+
+.hero p{
+  color:#666;
+  max-width:500px;
+  margin:0 auto 30px;
+}
+
+/* CARD */
+.container{
+  max-width:600px;
+  margin:20px auto;
+  padding:20px;
+}
+
+.card{
+  background:white;
+  border-radius:20px;
+  padding:30px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.08);
+  animation:fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn{
+  from{opacity:0;transform:translateY(20px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* FEATURES */
+.features{
+  margin:25px 0;
+}
+
+.feature{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:12px;
+  font-size:15px;
+}
+
+.feature span{
+  font-size:18px;
+}
+
+/* BUTTON */
+.btn{
+  display:block;
+  text-align:center;
+  background: linear-gradient(135deg,#0088cc,#0072ff);
+  color:white;
+  padding:16px;
+  border-radius:14px;
+  font-size:18px;
+  font-weight:600;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* TRUST */
+.trust{
+  text-align:center;
+  margin-top:20px;
+  font-size:13px;
+  color:#888;
+}
+
+/* FOOTER */
+.footer{
+  text-align:center;
+  font-size:12px;
+  color:#aaa;
+  margin:30px 0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <div class="logo">PayFlex Service</div>
+  <div class="badge">Official Support</div>
+</div>
+
+<div class="hero">
+  <h1>Bantuan Cepat & Profesional</h1>
+  <p>Kami siap membantu kebutuhan layanan digital Anda dengan respon cepat dan terpercaya melalui Telegram.</p>
+</div>
+
+<div class="container">
+  <div class="card">
+
+    <div class="features">
+      <div class="feature"><span>⚡</span> Respon cepat & real-time</div>
+      <div class="feature"><span>🔒</span> Aman & tanpa pengambilan data sensitif</div>
+      <div class="feature"><span>💬</span> Support langsung via Telegram</div>
+      <div class="feature"><span>✅</span> Layanan profesional & terpercaya</div>
+    </div>
+
+    <a href="@BoostpayflexBot" target="_blank" class="btn">
+      Chat Sekarang di Telegram
+    </a>
+
+    <div class="trust">
+      Tidak meminta PIN, OTP, atau data pribadi sensitif.
+    </div>
+
+  </div>
+</div>
+
+<div class="footer">
+  © 2026 PayFlex Service • All Rights Reserved
+</div>
+
+</body>
+</html>
